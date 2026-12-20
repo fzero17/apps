@@ -26,13 +26,13 @@ export default function AppTerms({ app, appTerms }){
         <title>{`${app.title} · Terms of Use`}</title>
         <meta
           name="description"
-          content={`Terms of Use, purchase details, and usage guidelines for ${app.title}.`}
+          content={appTerms?.summary || `Terms of Use, purchase details, and usage guidelines for ${app.title}.`}
         />
       </Head>
       <div className="privacy-inner">
         <section className="privacy-hero">
           <h1>{app.title} Terms of Use</h1>
-          <p>Review the purchase details, usage guidelines, and App Store terms required for downloading {app.title}.</p>
+          <p>{appTerms?.summary || `Review the purchase details, usage guidelines, and App Store terms required for downloading ${app.title}.`}</p>
         </section>
 
         <article className="privacy-card">
